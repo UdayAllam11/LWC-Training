@@ -1,0 +1,21 @@
+<template>
+
+    <lightning-card title="Apex To LWC Property" icon-name="custom:custom25">
+
+    <template if:true={account.data}>
+        <template for:each={account.data} for:item="acc">
+
+            <p key={acc.id}>{acc.Name} ------ {acc.Phone}</p>
+
+
+        </template>
+
+
+
+</template>
+
+
+
+    </lightning-card>
+    
+</template>
